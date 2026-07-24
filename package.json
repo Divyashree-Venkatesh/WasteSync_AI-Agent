@@ -1,0 +1,35 @@
+{
+  "name": "wastesync-backend",
+  "version": "3.0.0",
+  "description": "AI-powered smart waste management backend with Gemini Vision, GPS tracking, WebSockets, duplicate detection and real-time fleet management.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "AI",
+    "Gemini",
+    "Waste Management",
+    "Smart City",
+    "Socket.IO",
+    "Google AI",
+    "Hackathon"
+  ],
+  "author": "Divya Shree",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
